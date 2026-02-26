@@ -1,0 +1,9 @@
+.utama {
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+body {
+  background-color: rgb(210, 236, 208);
+}
+#footer{color: brown;}
+span{background-color: aqua;}
